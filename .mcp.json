@@ -5,19 +5,22 @@
             "args": [
                 "artisan",
                 "boost:mcp"
-            ]
+            ],
+            "env": {
+                "APP_ENV": "local"
+            }
         },
         "chrome-devtools": {
-            "command": "/home/hassisto/.local/node-v24.21.0-linux-x64/bin/npx",
+            "command": "npx",
             "args": [
                 "-y",
                 "chrome-devtools-mcp@latest",
-                "--executablePath=/home/hassisto/.local/chrome/chrome/linux-155.0.8059.84/chrome-linux64/chrome",
+                "--executablePath=${HOME}/.local/chrome/current/chrome",
                 "--headless",
                 "--isolated"
             ],
             "env": {
-                "PATH": "/home/hassisto/.local/node-v24.21.0-linux-x64/bin:/usr/local/bin:/usr/bin:/bin"
+                "PATH": "${HOME}/.local/node/bin:/usr/local/bin:/usr/bin:/bin"
             }
         }
     }
